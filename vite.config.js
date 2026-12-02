@@ -11,15 +11,14 @@ export default defineConfig({
         name: 'Solar App',
         short_name: 'SolarApp',
         description: 'Solar monitoring PWA',
-        theme_color: '#000000',
-        background_color: '#000000',
+        theme_color: '#0f172a',
+        background_color: '#0f172a',
         display: 'standalone',
+        start_url: '/',
         icons: [
-          {
-            src: 'icon.png',
-            sizes: '512x512',
-            type: 'image/png'
-          }
+          { src: 'icons/icon-192x192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icons/icon-512x512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'icons/icon-512x512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
         ]
       }
     })
