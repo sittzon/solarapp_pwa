@@ -3,6 +3,6 @@ node_modules/*
 obj/
 bin/
 dist/
-*/.DS_Store
+.DS_Store
 */config.py
 .venv/*
