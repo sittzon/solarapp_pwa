@@ -1,3 +1,5 @@
+import '@fontsource-variable/bricolage-grotesque/standard.css'
+import './lib/theme.css'
 import App from './App.svelte'
 import { mount } from 'svelte'
 
