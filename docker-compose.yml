@@ -8,7 +8,7 @@ services:
         - VITE_API_URL=/api/
     restart: always
     ports:
-      - 5173:80
+      - "127.0.0.1:5173:80"
     container_name: solarapp
 
   api:
@@ -17,7 +17,7 @@ services:
       dockerfile: Dockerfile
     restart: always
     ports:
-      - 8000:8000
+      - "127.0.0.1:8000:8000"
     container_name: solarapp_api
     volumes:
       - ./shinemonitor_api/token:/app/token

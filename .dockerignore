@@ -1,0 +1,15 @@
+.git
+.gitignore
+.gitmodules
+.claude
+CLAUDE.md
+.env
+.env.*
+**/.DS_Store
+node_modules
+dist
+shinemonitor_api
+README.md
+docker-compose.yml
+Dockerfile
+.dockerignore
